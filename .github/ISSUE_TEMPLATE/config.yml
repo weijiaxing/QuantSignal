@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 文档站点
+    url: https://github.com/weijiaxing/QuantSignal
+    about: 请先阅读文档站点与 README，确认问题是否已被覆盖
