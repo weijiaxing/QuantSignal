@@ -1,0 +1,32 @@
+strategies:
+  equities_intraday:
+    default:
+      timeframes: ["1m","5m","15m"]
+      orb_minutes: 15
+      vwap_band_pct: 0.40
+      atr_k_stop: 1.5
+      atr_k_take: 2.2
+      vol_z_spike: 3.0
+      opening_only: false
+
+    US:
+      vol_z_spike: 2.5
+
+    ETF:
+      vwap_band_pct: 0.30
+      atr_k_stop: 1.2
+      vol_z_spike: 2.0
+
+    "ETF:QQQ":
+      orb_minutes: 10
+      opening_only: true
+      vwap_band_pct: 0.28
+      atr_k_stop: 1.15
+
+    STOCK:
+      vwap_band_pct: 0.50
+      atr_k_stop: 1.6
+      earnings_blackout: "1d"
+
+    "STOCK:Mega":
+      orb_minutes: 20

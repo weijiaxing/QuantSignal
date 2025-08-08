@@ -1,0 +1,5 @@
+quality_gate:
+  min_confidence: 70
+  min_rr: 1.6
+  cooldown_bars: 3
+  max_spread_pct: 0.03

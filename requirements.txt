@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+httpx
+websockets
+pydantic>=2
+numpy
+pandas
+pyyaml
+rich
+pytest

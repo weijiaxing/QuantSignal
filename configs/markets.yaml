@@ -1,0 +1,4 @@
+us:
+  symbols:
+    QQQ: { type: ETF, cap_tier: Mega }
+    AAPL: { type: STOCK, cap_tier: Mega }

@@ -1,0 +1,27 @@
+site_name: Quant Signal System
+site_description: 全中文交易信号系统脚手架 v2.5-zh 文档
+site_url: https://example.com
+repo_name: quant-signal-system-skeleton-v2.5-zh
+nav:
+  - 首页: index.md
+  - 运行手册: runbook.md
+  - 配置: config.md
+  - 信号与质量门: signals.md
+  - 日志: logging.md
+  - 执行路由: exec.md
+  - 回测: backtest.md
+  - 测试: tests.md
+theme:
+  name: material
+  language: zh
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/your/repo
+plugins:
+  - search

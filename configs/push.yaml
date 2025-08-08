@@ -1,0 +1,3 @@
+push:
+  pushplus:
+    token: ${PUSHPLUS_TOKEN}

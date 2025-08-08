@@ -1,0 +1,8 @@
+app:
+  name: quant-signal-system
+  log_level: INFO
+  worker:
+    default_timeframes: ["1m","5m","15m"]
+logs:
+  base_dir: data/logs
+  format: jsonl
